@@ -92,6 +92,7 @@ class HookEntry : XposedModule() {
             RootConstants.KEY_HOOK_ISLAND_DYNAMIC_MIN_WIDTH,
             RootConstants.KEY_HOOK_ISLAND_DYNAMIC_MAX_WIDTH,
             RootConstants.KEY_HOOK_ISLAND_DISABLE_WIDTH_LIMIT,
+            RootConstants.KEY_HOOK_ISLAND_IGNORE_CENTER_CUTOUT,
             RootConstants.KEY_HOOK_ISLAND_BEHAVIOR_AFTER_PAUSE,
             RootConstants.KEY_HOOK_NO_LYRICS_LYRIC_BEHAVIOR,
             RootConstants.KEY_HOOK_TAIL_TIMEOUT_BEHAVIOR,

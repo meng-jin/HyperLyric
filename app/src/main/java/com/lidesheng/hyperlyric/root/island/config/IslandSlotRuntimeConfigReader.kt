@@ -36,10 +36,15 @@ internal object IslandSlotRuntimeConfigReader {
             RootConstants.KEY_HOOK_ISLAND_DISABLE_WIDTH_LIMIT,
             RootConstants.DEFAULT_HOOK_ISLAND_DISABLE_WIDTH_LIMIT
         )
+        val ignoreCenterCutout = prefs.getBoolean(
+            RootConstants.KEY_HOOK_ISLAND_IGNORE_CENTER_CUTOUT,
+            RootConstants.DEFAULT_HOOK_ISLAND_IGNORE_CENTER_CUTOUT
+        )
         val minIslandWidth = SuperIslandWidthPolicy.minIslandWidth(showAlbum, showRhythm)
         val maxIslandWidth = SuperIslandWidthPolicy.maxIslandWidth(
             showRhythm = showRhythm,
-            disableWidthLimit = disableWidthLimit
+            disableWidthLimit = disableWidthLimit,
+            ignoreCenterCutout = ignoreCenterCutout
         )
         val fixedIslandWidth = SuperIslandWidthPolicy.normalizeIslandWidth(
             islandWidth = prefs.getInt(
@@ -48,7 +53,8 @@ internal object IslandSlotRuntimeConfigReader {
             ),
             showAlbum = showAlbum,
             showRhythm = showRhythm,
-            disableWidthLimit = disableWidthLimit
+            disableWidthLimit = disableWidthLimit,
+            ignoreCenterCutout = ignoreCenterCutout
         )
         val widthMode = prefs.getInt(
             RootConstants.KEY_HOOK_ISLAND_WIDTH_MODE,
@@ -132,16 +138,19 @@ internal object IslandSlotRuntimeConfigReader {
                     islandWidth = effectiveMinWidth,
                     showAlbum = showAlbum,
                     showRhythm = showRhythm,
-                    disableWidthLimit = disableWidthLimit
+                    disableWidthLimit = disableWidthLimit,
+                    ignoreCenterCutout = ignoreCenterCutout
                 ),
                 rightMinWidthDp = effectiveMinWidth,
                 leftMaxWidthDp = SuperIslandWidthPolicy.leftContentWidth(
                     islandWidth = effectiveMaxWidth,
                     showAlbum = showAlbum,
                     showRhythm = showRhythm,
-                    disableWidthLimit = disableWidthLimit
+                    disableWidthLimit = disableWidthLimit,
+                    ignoreCenterCutout = ignoreCenterCutout
                 ),
-                rightMaxWidthDp = effectiveMaxWidth
+                rightMaxWidthDp = effectiveMaxWidth,
+                ignoreCenterCutout = ignoreCenterCutout
             ),
             dynamicWidthBasis = dynamicWidthBasis,
             pauseBehavior = prefs.getInt(

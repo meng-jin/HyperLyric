@@ -74,6 +74,8 @@ object RootConstants {
     const val KEY_HOOK_ISLAND_DYNAMIC_MAX_WIDTH = "key_hook_island_dynamic_max_width"
     const val KEY_HOOK_ISLAND_DYNAMIC_WIDTH_BASIS = "key_hook_island_dynamic_width_basis"
     const val KEY_HOOK_ISLAND_DISABLE_WIDTH_LIMIT = "key_hook_island_disable_width_limit"
+    // 忽视超级岛默认的中挖孔：左挖孔机型中间没有摄像头，可让歌词/音乐信息吃满中间显示区域
+    const val KEY_HOOK_ISLAND_IGNORE_CENTER_CUTOUT = "key_hook_island_ignore_center_cutout"
     const val KEY_HOOK_ISLAND_BEHAVIOR_AFTER_PAUSE = "key_hook_island_behavior_after_pause"
     const val KEY_HOOK_ISLAND_LONG_PRESS_BEHAVIOR = "key_hook_island_long_press_behavior"
     const val KEY_HOOK_ISLAND_SWIPE_BEHAVIOR = "key_hook_island_swipe_behavior"
@@ -444,6 +446,7 @@ object RootConstants {
     const val ISLAND_DYNAMIC_WIDTH_BASIS_LYRIC_ONLY = 1
     const val DEFAULT_HOOK_ISLAND_DYNAMIC_WIDTH_BASIS = ISLAND_DYNAMIC_WIDTH_BASIS_ALL
     const val DEFAULT_HOOK_ISLAND_DISABLE_WIDTH_LIMIT = false
+    const val DEFAULT_HOOK_ISLAND_IGNORE_CENTER_CUTOUT = false
     const val DEFAULT_HOOK_ISLAND_BEHAVIOR_AFTER_PAUSE = 0
     const val ISLAND_LONG_PRESS_BEHAVIOR_LYRIC_SHARE = 0
     const val ISLAND_LONG_PRESS_BEHAVIOR_TOGGLE_PLAYBACK = 1

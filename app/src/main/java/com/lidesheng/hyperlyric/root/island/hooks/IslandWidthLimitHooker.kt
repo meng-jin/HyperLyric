@@ -206,9 +206,15 @@ internal object IslandWidthLimitHooker {
 
     private fun isEnabled(): Boolean {
         return runCatching {
-            HookEntry.instance?.prefs?.getBoolean(
+            val prefs = HookEntry.instance?.prefs ?: return@runCatching false
+            // 解除宽度限制 或 忽视默认中挖孔 都要放开 SystemUI 原生岛宽度，
+            // 让原生大岛变宽并覆盖中间显示区域，注入内容才有空间吃满中间。
+            prefs.getBoolean(
                 RootConstants.KEY_HOOK_ISLAND_DISABLE_WIDTH_LIMIT,
                 RootConstants.DEFAULT_HOOK_ISLAND_DISABLE_WIDTH_LIMIT
+            ) == true || prefs.getBoolean(
+                RootConstants.KEY_HOOK_ISLAND_IGNORE_CENTER_CUTOUT,
+                RootConstants.DEFAULT_HOOK_ISLAND_IGNORE_CENTER_CUTOUT
             ) == true
         }.getOrDefault(false)
     }

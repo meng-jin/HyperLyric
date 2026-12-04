@@ -430,6 +430,8 @@
   <string name="summary_super_island_width_fixed">العرض الحالي: %1$d</string>
   <string name="summary_super_island_width_dynamic">العرض الحالي: %1$d - %2$d</string>
   <string name="title_super_island_disable_width_limit">إزالة الحد الأقصى لطول HyperIsland</string>
+  <string name="title_super_island_ignore_center_cutout">تجاهل ثقب الكاميرا المركزي الافتراضي</string>
+  <string name="summary_super_island_ignore_center_cutout">في الهواتف ذات ثقب الكاميرا الأيسر لا توجد كاميرا في المنتصف. فعّل هذا الخيار للاستفادة الكاملة من منطقة العرض الوسطى.</string>
   <string name="title_left_padding">حشو المحتوى الأيسر</string>
   <string name="title_right_padding">حشو المحتوى الأيمن</string>
   <string name="label_left_padding">الحشو الأيسر</string>

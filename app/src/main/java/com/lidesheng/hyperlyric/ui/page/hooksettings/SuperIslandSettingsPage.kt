@@ -128,6 +128,14 @@ fun SuperIslandSettingsPage() {
             )
         )
     }
+    var ignoreCenterCutout by remember {
+        mutableStateOf(
+            prefs.getBoolean(
+                RootConstants.KEY_HOOK_ISLAND_IGNORE_CENTER_CUTOUT,
+                RootConstants.DEFAULT_HOOK_ISLAND_IGNORE_CENTER_CUTOUT
+            )
+        )
+    }
     val audioCover = SuperIslandContentStylePolicy.isAlbumCoverVisible(audioCoverStyle)
     val audioRhythm = audioRhythmMode != RootConstants.ISLAND_MUSIC_WAVE_MODE_HIDDEN
     val islandWidthMin = SuperIslandWidthPolicy.minIslandWidth(audioCover, audioRhythm)
@@ -704,6 +712,18 @@ fun SuperIslandSettingsPage() {
                                     clampDynamicWidthRangeIfNeeded(audioCover, audioRhythm)
                                     saveConfig(
                                         RootConstants.KEY_HOOK_ISLAND_DISABLE_WIDTH_LIMIT,
+                                        enabled
+                                    )
+                                }
+                            )
+                            SwitchPreference(
+                                title = stringResource(id = R.string.title_super_island_ignore_center_cutout),
+                                summary = stringResource(id = R.string.summary_super_island_ignore_center_cutout),
+                                checked = ignoreCenterCutout,
+                                onCheckedChange = { enabled ->
+                                    ignoreCenterCutout = enabled
+                                    saveConfig(
+                                        RootConstants.KEY_HOOK_ISLAND_IGNORE_CENTER_CUTOUT,
                                         enabled
                                     )
                                 }

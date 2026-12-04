@@ -560,6 +560,8 @@
     <string name="summary_super_island_width_fixed">当前长度：%1$d</string>
     <string name="summary_super_island_width_dynamic">当前长度：%1$d - %2$d</string>
     <string name="title_super_island_disable_width_limit">解除超级岛最大长度限制</string>
+  <string name="title_super_island_ignore_center_cutout">忽视超级岛默认的中挖孔</string>
+  <string name="summary_super_island_ignore_center_cutout">左挖孔机型中间没有摄像头。开启后不再按中央挖孔限制两侧宽度，让歌词或音乐信息完整利用中间显示区域。</string>
     <string name="title_left_padding">左侧内容内边距</string>
     <string name="title_right_padding">右侧内容内边距</string>
     <string name="label_left_padding">左边距</string>
